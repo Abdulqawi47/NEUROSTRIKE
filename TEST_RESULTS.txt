@@ -1,0 +1,18 @@
+test_adaptive_simulated_match (test_engine.EngineTests.test_adaptive_simulated_match) ... ok
+test_bandit_explores_then_prefers (test_engine.EngineTests.test_bandit_explores_then_prefers) ... ok
+test_bounded_speed (test_engine.EngineTests.test_bounded_speed) ... ok
+test_goal_mouth_and_rail (test_engine.EngineTests.test_goal_mouth_and_rail) ... ok
+test_impulse (test_engine.EngineTests.test_impulse) ... ok
+test_learning_disabled (test_engine.EngineTests.test_learning_disabled) ... ok
+test_match_finish (test_engine.EngineTests.test_match_finish) ... ok
+test_memory_and_bad_data (test_engine.EngineTests.test_memory_and_bad_data) ... ok
+test_rail_bounce (test_engine.EngineTests.test_rail_bounce) ... ok
+test_reflection (test_engine.EngineTests.test_reflection) ... ok
+test_striker_constraints (test_engine.EngineTests.test_striker_constraints) ... ok
+test_screens_and_input (test_ui.UITest.test_screens_and_input) ... ok
+
+----------------------------------------------------------------------
+Ran 12 tests in 0.599s
+
+OK
+pygame-ce 2.5.8 (SDL 2.32.10, Python 3.12.16)
